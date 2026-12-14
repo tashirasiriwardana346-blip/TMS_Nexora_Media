@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMS Nexora Media — Design &bull; Media &bull; Digital</title>
+  <meta name="description" content="TMS Nexora Media — Professional Creative Services for Graphic Design, Video Editing, CV & Document Design, Presentations, Social Media Handling, and Photography." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+            floatSlow: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            }
+          },
+          animation: {
+            marquee: 'marquee 28s linear infinite',
+            floatSlow: 'floatSlow 6s ease-in-out infinite',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .bg-grid-pattern {
+      background-image:
+        linear-gradient(to right, rgba(251, 191, 36, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(251, 191, 36, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans antialiased selection:bg-amber-400/30 selection:text-amber-200 overflow-x-hidden">
+
+  <!-- Ambient Gold & Obsidian Background -->
+  <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+    <div class="absolute inset-0 bg-grid-pattern opacity-70"></div>
+    <div class="absolute -top-40 -left-32 w-[34rem] h-[34rem] rounded-full bg-amber-500/15 blur-[140px]"></div>
+    <div class="absolute top-1/3 -right-32 w-[30rem] h-[30rem] rounded-full bg-yellow-500/10 blur-[140px]"></div>
+    <div class="absolute -bottom-40 left-1/3 w-[28rem] h-[28rem] rounded-full bg-amber-600/10 blur-[140px]"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-neutral-950/85 border-b border-amber-500/15">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-300 via-yellow-500 to-amber-600 grid place-items-center shadow-lg shadow-amber-500/25 group-hover:scale-105 transition-transform">
+          <span class="font-display font-bold text-neutral-950 text-base tracking-tighter">TM</span>
+        </span>
+        <span class="leading-tight">
+          <span class="block font-display font-bold text-lg tracking-tight text-white">TMS NEXORA</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[0.24em] text-amber-400">Media &bull; Design &bull; Digital</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-neutral-300" aria-label="Primary Navigation">
+        <a href="#services" class="hover:text-amber-300 transition-colors">Services</a>
+        <a href="#pricing" class="hover:text-amber-300 transition-colors">Prices</a>
+        <a href="#posts" class="hover:text-amber-300 transition-colors">Posts</a>
+        <a href="#gallery" class="hover:text-amber-300 transition-colors">Gallery</a>
+        <a href="#contact" class="hover:text-amber-300 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://www.facebook.com/share/1deKWo2N3i/" target="_blank" rel="noopener noreferrer" aria-label="TMS Nexora Media Facebook" title="Facebook" class="hidden sm:grid w-9 h-9 rounded-full border border-white/10 bg-white/5 place-items-center text-neutral-300 hover:text-amber-300 hover:border-amber-400/50 transition-all">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@tms_nexora_media?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TMS Nexora Media TikTok" title="TikTok" class="hidden sm:grid w-9 h-9 rounded-full border border-white/10 bg-white/5 place-items-center text-neutral-300 hover:text-amber-300 hover:border-amber-400/50 transition-all">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </a>
+        <a href="https://wa.me/94769308961" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 hover:brightness-110 shadow-lg shadow-amber-500/25 transition-all hover:-translate-y-0.5">
+          WhatsApp Us
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <button id="menuToggle" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden w-10 h-10 rounded-xl border border-amber-400/25 bg-white/5 grid place-items-center text-neutral-200 hover:bg-white/10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-amber-500/15 bg-neutral-950/95 px-6 py-5 space-y-3">
+      <a href="#services" class="block py-2 text-neutral-300 hover:text-amber-300 border-b border-white/5">Services</a>
+      <a href="#pricing" class="block py-2 text-neutral-300 hover:text-amber-300 border-b border-white/5">Price List</a>
+      <a href="#posts" class="block py-2 text-neutral-300 hover:text-amber-300 border-b border-white/5">Posts</a>
+      <a href="#gallery" class="block py-2 text-neutral-300 hover:text-amber-300 border-b border-white/5">Gallery</a>
+      <a href="#contact" class="block py-2 text-neutral-300 hover:text-amber-300">Contact</a>
+      <div class="grid grid-cols-2 gap-2.5 pt-2">
+        <a href="https://www.facebook.com/share/1deKWo2N3i/" target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full text-xs font-semibold border border-white/15 bg-white/5 text-white">Facebook</a>
+        <a href="https://www.tiktok.com/@tms_nexora_media?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full text-xs font-semibold border border-white/15 bg-white/5 text-white">TikTok</a>
+      </div>
+      <a href="https://wa.me/94769308961" target="_blank" rel="noopener noreferrer" class="block text-center mt-2 px-5 py-3 rounded-full text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500">WhatsApp: +94 76 930 8961</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="pt-12 pb-16 lg:pt-20 lg:pb-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold tracking-wide mb-6">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-400"></span>
+            </span>
+            Your Vision, Our Creativity &bull; Create. Connect. Grow.
+          </div>
+
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.06] text-white mb-6">
+            Professional
+            <span class="bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+              Creative Touch
+            </span>
+            for Every Idea
+          </h1>
+
+          <p class="text-neutral-300 text-base sm:text-lg max-w-xl leading-relaxed mb-8">
+            <strong class="text-white font-semibold">TMS Nexora Media</strong> delivers Graphic Design, Video Editing, Typesetting &amp; CV Design, Presentation Design, Photography &amp; Videography, Photo Printing &amp; Framing Gifts, and Social Media Channel Handling — affordable, simple, and professional.
+          </p>
+
+          <div class="flex flex-wrap gap-4 mb-10">
+            <a href="https://wa.me/94769308961" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-sm sm:text-base font-bold text-neutral-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 shadow-xl shadow-amber-500/25 hover:brightness-110 transition-all hover:-translate-y-0.5">
+              <span>Order on WhatsApp</span>
+              <span class="text-xs font-semibold opacity-80">+94 76 930 8961</span>
+            </a>
+            <a href="#pricing" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm sm:text-base font-semibold text-neutral-100 bg-white/5 border border-amber-400/25 hover:bg-amber-400/10 hover:border-amber-400/50 transition-all hover:-translate-y-0.5">
+              View Price List
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-5 pt-7 border-t border-white/10 max-w-lg">
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-amber-300">Creative</p>
+              <p class="text-xs sm:text-sm text-neutral-400 mt-0.5">Modern Designs</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-white">HD Quality</p>
+              <p class="text-xs sm:text-sm text-neutral-400 mt-0.5">Studio Output</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-amber-300">Fast</p>
+              <p class="text-xs sm:text-sm text-neutral-400 mt-0.5">Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase using User's Studio Photo -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl bg-neutral-900/90 border border-amber-400/30 p-3 sm:p-4 shadow-2xl shadow-amber-500/15 animate-floatSlow">
+            <div class="relative overflow-hidden rounded-2xl border border-white/10 cursor-pointer group" onclick="openLightbox('images/studio-hero.jpg', 'TMS Nexora Media — Design • Media • Digital')">
+              <img src="images/studio-hero.jpg" alt="TMS Nexora Media Studio Showcase" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+              <div class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-neutral-950/80 backdrop-blur-md border border-amber-400/30 text-[11px] font-semibold text-amber-300">
+                Click to Zoom
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 mt-3 text-center">
+              <div class="rounded-xl bg-white/[0.03] border border-white/10 py-2.5 px-2">
+                <p class="text-[11px] text-neutral-400">Graphic &amp; CV</p>
+                <p class="font-display font-semibold text-xs sm:text-sm text-white">Rs. 300/- Up</p>
+              </div>
+              <div class="rounded-xl bg-white/[0.03] border border-white/10 py-2.5 px-2">
+                <p class="text-[11px] text-neutral-400">Video Edits</p>
+                <p class="font-display font-semibold text-xs sm:text-sm text-amber-300">Raw &rarr; Cinematic</p>
+              </div>
+              <div class="rounded-xl bg-white/[0.03] border border-white/10 py-2.5 px-2">
+                <p class="text-[11px] text-neutral-400">Motto</p>
+                <p class="font-display font-semibold text-xs sm:text-sm text-white">Small Ideas, Big Impact</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wide Studio Banner -->
+    <section class="py-4">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="rounded-3xl overflow-hidden border border-amber-400/25 bg-neutral-900/80 shadow-xl shadow-amber-500/10 cursor-pointer group" onclick="openLightbox('images/banner-wide.jpg', 'TMS Nexora Media — Official Studio Banner')">
+          <img src="images/banner-wide.jpg" alt="Nexora Media Wide Banner — Design, Media, Digital" class="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-500" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Marquee -->
+    <div class="mt-10 border-y border-amber-500/15 bg-neutral-900/60 py-4 overflow-hidden">
+      <div class="flex whitespace-nowrap w-max animate-marquee">
+        <div class="flex items-center gap-10 px-5 text-xs sm:text-sm font-display font-semibold tracking-[0.18em] uppercase text-neutral-300">
+          <span class="text-amber-400">&#9670;</span><span>Graphic Design</span>
+          <span class="text-amber-400">&#9670;</span><span>Video Editing</span>
+          <span class="text-amber-400">&#9670;</span><span>Typesetting &amp; CV Design</span>
+          <span class="text-amber-400">&#9670;</span><span>Presentation Design</span>
+          <span class="text-amber-400">&#9670;</span><span>Photography &amp; Videography</span>
+          <span class="text-amber-400">&#9670;</span><span>Photo Printing &amp; Framing Gifts</span>
+          <span class="text-amber-400">&#9670;</span><span>Social Media Channel Handling</span>
+        </div>
+        <div class="flex items-center gap-10 px-5 text-xs sm:text-sm font-display font-semibold tracking-[0.18em] uppercase text-neutral-300" aria-hidden="true">
+          <span class="text-amber-400">&#9670;</span><span>Graphic Design</span>
+          <span class="text-amber-400">&#9670;</span><span>Video Editing</span>
+          <span class="text-amber-400">&#9670;</span><span>Typesetting &amp; CV Design</span>
+          <span class="text-amber-400">&#9670;</span><span>Presentation Design</span>
+          <span class="text-amber-400">&#9670;</span><span>Photography &amp; Videography</span>
+          <span class="text-amber-400">&#9670;</span><span>Photo Printing &amp; Framing Gifts</span>
+          <span class="text-amber-400">&#9670;</span><span>Social Media Channel Handling</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Section (All 6 Services from Brand Poster) -->
+    <section id="services" class="py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Our Services</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-2">
+              Design, Media &amp; Digital Services
+            </h2>
+          </div>
+          <p class="text-neutral-400 max-w-md text-sm sm:text-base">
+            Professional creative services for your personal, business, and educational needs — all in one place.
+          </p>
+        </div>
+
+        <!-- Custom Black & Gold Studio Craft Showcase -->
+        <div class="grid sm:grid-cols-2 gap-6 mb-10">
+          <div class="group rounded-3xl overflow-hidden bg-neutral-900/80 border border-amber-400/20 hover:border-amber-400/60 transition-all cursor-pointer" onclick="openLightbox('images/service-graphic-design.jpg', 'Graphic Design &amp; Luxury Brand Identity')">
+            <div class="aspect-video overflow-hidden">
+              <img src="images/service-graphic-design.jpg" alt="Graphic Design and Brand Identity Showcase" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-amber-400">Visual Identity</p>
+                <h3 class="font-display font-bold text-lg text-white mt-0.5">Graphic Design &amp; Branding</h3>
+              </div>
+              <span class="text-xs font-semibold text-amber-300">Zoom &#8599;</span>
+            </div>
+          </div>
+
+          <div class="group rounded-3xl overflow-hidden bg-neutral-900/80 border border-amber-400/20 hover:border-amber-400/60 transition-all cursor-pointer" onclick="openLightbox('images/service-video-editing.jpg', 'Cinematic Video Editing &amp; Color Grading')">
+            <div class="aspect-video overflow-hidden">
+              <img src="images/service-video-editing.jpg" alt="Video Production and Color Grading Studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-amber-400">Post Production</p>
+                <h3 class="font-display font-bold text-lg text-white mt-0.5">Video Editing &amp; Color Grading</h3>
+              </div>
+              <span class="text-xs font-semibold text-amber-300">Zoom &#8599;</span>
+            </div>
+          </div>
+
+          <div class="group rounded-3xl overflow-hidden bg-neutral-900/80 border border-amber-400/20 hover:border-amber-400/60 transition-all cursor-pointer" onclick="openLightbox('images/service-photography.jpg', 'Studio Photography &amp; Retouching')">
+            <div class="aspect-video overflow-hidden">
+              <img src="images/service-photography.jpg" alt="Studio Photography and Retouching Showcase" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-amber-400">Studio Capture</p>
+                <h3 class="font-display font-bold text-lg text-white mt-0.5">Photography &amp; Retouching</h3>
+              </div>
+              <span class="text-xs font-semibold text-amber-300">Zoom &#8599;</span>
+            </div>
+          </div>
+
+          <div class="group rounded-3xl overflow-hidden bg-neutral-900/80 border border-amber-400/20 hover:border-amber-400/60 transition-all cursor-pointer" onclick="openLightbox('images/service-digital-social.jpg', 'Presentations, Social Media &amp; Digital Layouts')">
+            <div class="aspect-video overflow-hidden">
+              <img src="images/service-digital-social.jpg" alt="Social Media and Presentation Design Workspace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-amber-400">Digital &amp; Decks</p>
+                <h3 class="font-display font-bold text-lg text-white mt-0.5">Social Media &amp; Presentations</h3>
+              </div>
+              <span class="text-xs font-semibold text-amber-300">Zoom &#8599;</span>
+            </div>
+          </div>
+
+          <!-- Featured Wide Studio Visual: Photo Printing & Framing Gifts -->
+          <div class="sm:col-span-2 group rounded-3xl overflow-hidden bg-gradient-to-r from-neutral-900/90 via-neutral-900/80 to-amber-950/30 border border-amber-400/25 hover:border-amber-400/60 transition-all grid md:grid-cols-12 items-center">
+            <div class="md:col-span-6 aspect-video md:aspect-auto md:h-full overflow-hidden cursor-pointer" onclick="openLightbox('images/service-photo-printing.jpg', 'Photo Printing &amp; Framing Gifts — TMS Nexora Media')">
+              <img src="images/service-photo-printing.jpg" alt="Photo Printing and Custom Framing Gifts Showcase" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="md:col-span-6 p-6 sm:p-8 space-y-3">
+              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-amber-400/15 text-amber-300 border border-amber-400/30">New Signature Service</span>
+              <h3 class="font-display font-bold text-2xl text-white">Photo Printing &amp; Framing Gifts</h3>
+              <p class="text-sm text-neutral-300 leading-relaxed">
+                Turn favorite memories into timeless keepsakes with crisp studio photo prints, custom matte-black or gold frames, and gift-wrapped presentation boxes for birthdays, anniversaries, and graduations.
+              </p>
+              <div class="pt-2">
+                <a href="#contact" data-plan="Photo Printing & Framing Gifts" class="plan-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">
+                  Order Framed Gift &#8594;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 1. Graphic Design -->
+          <article class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-amber-400/50 p-7 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 text-amber-300 grid place-items-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-3">1. Graphic Design</h3>
+            <ul class="space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Social Media Posts &amp; Flyers</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Banners, Covers &amp; Class Posters</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Simple Logo &amp; Business Cards</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Invitations, Certificates &amp; Letterheads</li>
+            </ul>
+          </article>
+
+          <!-- 2. Video Editing -->
+          <article class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-rose-400/50 p-7 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-rose-500/15 border border-rose-400/30 text-rose-300 grid place-items-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <polygon points="23 7 16 12 23 17 23 7"/>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-3">2. Video Editing</h3>
+            <ul class="space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><span class="text-rose-400">&bull;</span> Short Video / Reel Editing</li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">&bull;</span> TikTok &amp; Facebook Short Videos</li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">&bull;</span> Photo Slideshow &amp; Basic Edits</li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">&bull;</span> Color Grading &amp; Music Beat Sync</li>
+            </ul>
+          </article>
+
+          <!-- 3. Typesetting & CV Design -->
+          <article class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-cyan-400/50 p-7 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 text-cyan-300 grid place-items-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-3">3. Typesetting &amp; CV Design</h3>
+            <ul class="space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">&bull;</span> CV / Resume Design (Rs. 300/-+)</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">&bull;</span> Sinhala &amp; English Typing</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">&bull;</span> Letters, Applications &amp; PDFs</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">&bull;</span> Worksheets, Papers &amp; Tutes</li>
+            </ul>
+          </article>
+
+          <!-- 4. Presentation Design -->
+          <article class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-purple-400/50 p-7 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-purple-500/15 border border-purple-400/30 text-purple-300 grid place-items-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-3">4. Presentation Design</h3>
+            <ul class="space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><span class="text-purple-400">&bull;</span> Presentation / PPT Design</li>
+              <li class="flex items-center gap-2"><span class="text-purple-400">&bull;</span> School &amp; University Slides</li>
+              <li class="flex items-center gap-2"><span class="text-purple-400">&bull;</span> Educational Presentations</li>
+              <li class="flex items-center gap-2"><span class="text-purple-400">&bull;</span> Creative Slides &amp; Animations</li>
+            </ul>
+          </article>
+
+          <!-- 5. Photography & Videography -->
+          <article class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-orange-400/50 p-7 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-orange-500/15 border border-orange-400/30 text-orange-300 grid place-items-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-3">5. Photography &amp; Videography</h3>
+            <ul class="space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><span class="text-orange-400">&bull;</span> Event &amp; Celebration Coverage</li>
+              <li class="flex items-center gap-2"><span class="text-orange-400">&bull;</span> Portrait &amp; Product Shoots</li>
+              <li class="flex items-center gap-2"><span class="text-orange-400">&bull;</span> Photo Retouching &amp; Enhancement</li>
+              <li class="flex items-center gap-2"><span class="text-orange-400">&bull;</span> Promotional Video Shoots</li>
+            </ul>
+          </article>
+
+          <!-- 6. Photo Printing & Framing Gifts -->
+          <article class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-amber-400/50 p-7 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 text-amber-300 grid place-items-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <rect x="7" y="7" width="10" height="10" rx="1"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-3">6. Photo Printing &amp; Framing Gifts</h3>
+            <ul class="space-y-2 text-sm text-neutral-300">
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> High-Resolution Photo Prints</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Custom Black &amp; Gold Frames</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Birthday &amp; Anniversary Gift Frames</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400">&bull;</span> Collage &amp; Memory Boards</li>
+            </ul>
+          </article>
+
+          <!-- 7. Social Media Channel Handling (Full-width bottom banner card) -->
+          <article class="md:col-span-2 lg:col-span-3 rounded-3xl bg-gradient-to-r from-emerald-950/40 via-neutral-900/85 to-neutral-900/85 border border-emerald-400/25 hover:border-emerald-400/50 p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 transition-all">
+            <div class="flex items-start gap-5">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 grid place-items-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="18" cy="5" r="3"/>
+                  <circle cx="6" cy="12" r="3"/>
+                  <circle cx="18" cy="19" r="3"/>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-xl text-white mb-2">7. Social Media Channel Handling</h3>
+                <p class="text-sm text-neutral-300 max-w-2xl">
+                  End-to-end management for <strong class="text-white">Facebook, Instagram, TikTok, YouTube &amp; WhatsApp</strong> — including daily/monthly content planning, post + caption creation, reel publishing, and consistent audience growth.
+                </p>
+              </div>
+            </div>
+            <a href="#contact" data-plan="Social Media Channel Handling" class="plan-btn shrink-0 px-6 py-3 rounded-full text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">
+              Manage My Channels
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Low-Budget Price List Section (All items from uploaded price sheet) -->
+    <section id="pricing" class="py-20 lg:py-24 bg-neutral-900/45 border-y border-amber-500/15">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Affordable &bull; Simple &bull; Professional</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white mt-2">
+              Low-Budget Price List
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" onclick="openLightbox('images/price-list-sheet.jpg', 'Low-Budget Price List — TMS Nexora Media')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/5 border border-amber-400/35 text-amber-300 hover:bg-amber-400 hover:text-neutral-950 transition-all">
+              View Original Price Sheet &#8599;
+            </button>
+          </div>
+        </div>
+
+        <!-- Price Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Filter price categories">
+          <button type="button" class="price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-300 to-amber-500 text-neutral-950 transition-all" data-price-cat="all">All Categories</button>
+          <button type="button" class="price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 border border-white/10 text-neutral-300 hover:text-white transition-all" data-price-cat="graphic">Graphic Design</button>
+          <button type="button" class="price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 border border-white/10 text-neutral-300 hover:text-white transition-all" data-price-cat="document">Document &amp; Office Work</button>
+          <button type="button" class="price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 border border-white/10 text-neutral-300 hover:text-white transition-all" data-price-cat="video">Video &amp; Social Media</button>
+          <button type="button" class="price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 border border-white/10 text-neutral-300 hover:text-white transition-all" data-price-cat="education">Educational / Tuition</button>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-6">
+          <!-- Category 1: Graphic Design -->
+          <div class="price-card rounded-3xl bg-neutral-950/90 border border-amber-400/25 p-6 sm:p-8 flex flex-col justify-between" data-price-cat="graphic">
+            <div>
+              <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
+                <h3 class="font-display font-bold text-xl text-amber-300">Graphic Design</h3>
+                <span class="text-xs px-3 py-1 rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/25">8 Services</span>
+              </div>
+              <div class="divide-y divide-white/5 text-sm">
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Simple Social Media Post</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 300/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Professional Social Media Post</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Poster / Flyer Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Banner / Cover Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 700/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Invitation / Notice Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Simple Logo Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 1,000/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Business Card Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Letterhead Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+              </div>
+            </div>
+            <a href="https://wa.me/94769308961?text=Hello%20TMS%20Nexora%20Media!%20I%20would%20like%20to%20order%20a%20Graphic%20Design%20service." target="_blank" rel="noopener noreferrer" class="mt-6 block text-center py-3 rounded-full text-xs sm:text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">Order Graphic Design on WhatsApp</a>
+          </div>
+
+          <!-- Category 2: Document & Office Work -->
+          <div class="price-card rounded-3xl bg-neutral-950/90 border border-amber-400/25 p-6 sm:p-8 flex flex-col justify-between" data-price-cat="document">
+            <div>
+              <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
+                <h3 class="font-display font-bold text-xl text-amber-300">Document &amp; Office Work</h3>
+                <span class="text-xs px-3 py-1 rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/25">5 Services</span>
+              </div>
+              <div class="divide-y divide-white/5 text-sm">
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">CV / Resume Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 300/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Typing / Typesetting</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 50/- සිට / page</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Letter / Application Formatting</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 200/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Presentation / PPT Design</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 100/- සිට / slide</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">PDF / Document Formatting</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 300/- සිට</span></div>
+              </div>
+            </div>
+            <a href="https://wa.me/94769308961?text=Hello%20TMS%20Nexora%20Media!%20I%20would%20like%20to%20order%20a%20Document%20or%20CV%20service." target="_blank" rel="noopener noreferrer" class="mt-6 block text-center py-3 rounded-full text-xs sm:text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">Order Document / CV on WhatsApp</a>
+          </div>
+
+          <!-- Category 3: Video & Social Media -->
+          <div class="price-card rounded-3xl bg-neutral-950/90 border border-amber-400/25 p-6 sm:p-8 flex flex-col justify-between" data-price-cat="video">
+            <div>
+              <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
+                <h3 class="font-display font-bold text-xl text-amber-300">Video &amp; Social Media</h3>
+                <span class="text-xs px-3 py-1 rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/25">6 Services</span>
+              </div>
+              <div class="divide-y divide-white/5 text-sm">
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Short Video / Reel Editing</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 800/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">TikTok / Facebook Short Video</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 800/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Photo Slideshow Video</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 700/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Basic Video Editing</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 1,000/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Social Media Post + Caption</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Monthly Social Media Handling</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 5,000/- සිට</span></div>
+              </div>
+            </div>
+            <a href="https://wa.me/94769308961?text=Hello%20TMS%20Nexora%20Media!%20I%20would%20like%20to%20book%20a%20Video%20or%20Social%20Media%20package." target="_blank" rel="noopener noreferrer" class="mt-6 block text-center py-3 rounded-full text-xs sm:text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">Book Video / Social Handling</a>
+          </div>
+
+          <!-- Category 4: Educational / Tuition -->
+          <div class="price-card rounded-3xl bg-neutral-950/90 border border-amber-400/25 p-6 sm:p-8 flex flex-col justify-between" data-price-cat="education">
+            <div>
+              <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
+                <h3 class="font-display font-bold text-xl text-amber-300">Educational / Tuition</h3>
+                <span class="text-xs px-3 py-1 rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/25">4 Services</span>
+              </div>
+              <div class="divide-y divide-white/5 text-sm">
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Class Poster</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Class Cover / Notice</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 500/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Worksheet / Paper Formatting</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 300/- සිට</span></div>
+                <div class="py-2.5 flex items-center justify-between gap-4"><span class="text-neutral-200">Educational Presentation</span><span class="font-display font-bold text-amber-300 shrink-0">රු. 800/- සිට</span></div>
+              </div>
+            </div>
+            <a href="https://wa.me/94769308961?text=Hello%20TMS%20Nexora%20Media!%20I%20would%20like%20to%20order%20an%20Educational%20or%20Tuition%20design." target="_blank" rel="noopener noreferrer" class="mt-6 block text-center py-3 rounded-full text-xs sm:text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">Order Tuition / Class Design</a>
+          </div>
+        </div>
+
+        <!-- Custom Packages Note for Photography & Framing Gifts -->
+        <div class="mt-6 rounded-2xl bg-gradient-to-r from-amber-500/10 via-neutral-950/90 to-amber-500/10 border border-amber-400/25 p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="text-sm text-neutral-200">
+            <strong class="text-amber-300">Photography &amp; Videography</strong> and <strong class="text-amber-300">Photo Printing &amp; Framing Gifts</strong> are priced by shoot duration, print size, and frame style — message us on WhatsApp for an instant custom quote!
+          </p>
+          <a href="https://wa.me/94769308961?text=Hello%20TMS%20Nexora%20Media!%20Please%20send%20me%20rates%20for%20Photography%20/%20Photo%20Framing%20Gifts." target="_blank" rel="noopener noreferrer" class="shrink-0 px-5 py-2.5 rounded-full text-xs font-bold text-neutral-950 bg-amber-400 hover:bg-amber-300 transition-colors">Get Custom Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Service Highlights (Video Editing & CV Design Promos) -->
+    <section id="highlights" class="py-20 bg-neutral-900/40 border-y border-amber-500/10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-12">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Signature Highlights</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Popular Services &amp; Promotions</h2>
+        </div>
+
+        <!-- Highlight 1: Video Editing Raw -> Cinematic -->
+        <div class="grid lg:grid-cols-12 gap-8 items-center rounded-3xl bg-neutral-950/80 border border-amber-400/20 p-6 sm:p-8">
+          <div class="lg:col-span-6 overflow-hidden rounded-2xl border border-white/10 cursor-pointer group" onclick="openLightbox('images/video-editing-showcase.jpg', 'Video Editing: Raw to Cinematic')">
+            <img src="images/video-editing-showcase.jpg" alt="Raw to Cinematic Video Editing Showcase" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+          </div>
+          <div class="lg:col-span-6 space-y-5">
+            <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-400/15 text-amber-300 border border-amber-400/30">From Footage to Feelings</span>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-white">Raw Footage &rarr; Cinematic Masterpiece</h3>
+            <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+              Send us your raw clips and watch us transform them into vibrant, beat-synced stories with cinematic color grading, smooth transitions, and crisp audio.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-3 text-sm text-neutral-200">
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; Reels &amp; TikTok Shorts</div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; YouTube Videos</div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; Music + Beat Sync</div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; Fast Quality Delivery</div>
+            </div>
+            <a href="#contact" data-plan="Video Editing" class="plan-btn inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">
+              Book Video Edit
+            </a>
+          </div>
+        </div>
+
+        <!-- Highlight 2: Professional CV Design -->
+        <div class="grid lg:grid-cols-12 gap-8 items-center rounded-3xl bg-neutral-950/80 border border-amber-400/20 p-6 sm:p-8">
+          <div class="lg:col-span-7 space-y-5 order-2 lg:order-1">
+            <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-400/15 text-amber-300 border border-amber-400/30">Starting from Rs. 300/-</span>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-white">Professional &amp; Modern CV Design</h3>
+            <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+              Stand out to employers with a clean, job-application-ready CV tailored to your career field — delivered fast in print-ready PDF and digital formats.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-3 text-sm text-neutral-200">
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; Clean &amp; Attractive Layouts</div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; Job Application Ready</div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; Fast &amp; Quality Service</div>
+              <div class="rounded-xl bg-white/5 border border-white/10 p-3">&#10003; PDF / Digital Format</div>
+            </div>
+            <a href="#contact" data-plan="Typesetting & CV Design" class="plan-btn inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">
+              Order Your CV Now
+            </a>
+          </div>
+          <div class="lg:col-span-5 order-1 lg:order-2 overflow-hidden rounded-2xl border border-white/10 cursor-pointer group max-w-md mx-auto" onclick="openLightbox('images/cv-design-promo.jpg', 'Professional CV Design — Starting from Rs. 300/-')">
+            <img src="images/cv-design-promo.jpg" alt="Professional CV Design Promo — Rs. 300 upwards" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Brand Poster & Portfolio Gallery -->
+    <section id="gallery" class="py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Studio Showcase</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Brand Flyers &amp; Visual Gallery</h2>
+          </div>
+          <p class="text-neutral-400 max-w-md text-sm sm:text-base">
+            Click any poster below to view it in full resolution.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+          <div class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-amber-400/50 p-3 transition-all cursor-pointer group" onclick="openLightbox('images/services-poster.jpg', 'TMS Nexora Media — Full Service Guide')">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="images/services-poster.jpg" alt="TMS Nexora Media Full Service Poster" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between">
+              <span class="font-display font-semibold text-sm text-white">Complete Service Guide</span>
+              <span class="text-xs text-amber-400">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <div class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-amber-400/50 p-3 transition-all cursor-pointer group" onclick="openLightbox('images/926366257_122128555065478265_6574593405461241746_n.jpg', 'Typing &amp; Document Services — Sinhala &amp; English')">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="images/926366257_122128555065478265_6574593405461241746_n.jpg" alt="Typing and Document Services Poster" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between">
+              <span class="font-display font-semibold text-sm text-white">Typing &amp; Documents</span>
+              <span class="text-xs text-amber-400">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <div class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-amber-400/50 p-3 transition-all cursor-pointer group" onclick="openLightbox('images/brand-overview-card.jpg', 'TMS Nexora Media — Creative Content Overview')">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="images/brand-overview-card.jpg" alt="TMS Nexora Media Creative Content Card" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between">
+              <span class="font-display font-semibold text-sm text-white">Creative Content Card</span>
+              <span class="text-xs text-amber-400">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <div class="rounded-3xl bg-neutral-900/80 border border-white/10 hover:border-amber-400/50 p-3 transition-all cursor-pointer group" onclick="openLightbox('images/cv-design-promo.jpg', 'Professional CV Design — Starting from Rs. 300/-')">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="images/cv-design-promo.jpg" alt="Professional CV Design Flyer" class="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between">
+              <span class="font-display font-semibold text-sm text-white">CV Design Flyer</span>
+              <span class="text-xs text-amber-400">View Full &#8599;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media Promotional Posts -->
+    <section id="posts" class="py-20 bg-neutral-900/25 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Social Media Creatives</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Featured Promotional Posts</h2>
+          </div>
+          <p class="text-neutral-400 max-w-md text-sm sm:text-base">
+            Ready-to-share Black &amp; Gold promotional posts for TMS Nexora Media — click to preview or download.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-brand-identity.jpg', 'Brand Identity &amp; Logo Design — TMS Nexora Media')">
+              <img src="images/post-brand-identity.jpg" alt="Brand Identity and Logo Design Social Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Logo &amp; Branding</span>
+              <a href="images/post-brand-identity.jpg" download="TMS-Nexora-Brand-Identity-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-social-growth.jpg', 'Grow Your Social Media — TMS Nexora Media')">
+              <img src="images/post-social-growth.jpg" alt="Grow Your Social Media Promo Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Social Media Growth</span>
+              <a href="images/post-social-growth.jpg" download="TMS-Nexora-Social-Growth-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-video-editing.jpg', 'Cinematic Video Editing — TMS Nexora Media')">
+              <img src="images/post-video-editing.jpg" alt="Cinematic Video Editing Promo Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Video Editing</span>
+              <a href="images/post-video-editing.jpg" download="TMS-Nexora-Video-Editing-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-presentation-cv.jpg', 'Presentation &amp; CV Design — TMS Nexora Media')">
+              <img src="images/post-presentation-cv.jpg" alt="Presentation and CV Design Promo Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Presentations &amp; CVs</span>
+              <a href="images/post-presentation-cv.jpg" download="TMS-Nexora-Presentation-CV-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-photography-videography.jpg', 'Photography &amp; Videography — TMS Nexora Media')">
+              <img src="images/post-photography-videography.jpg" alt="Photography and Videography Social Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Photo &amp; Video Shoots</span>
+              <a href="images/post-photography-videography.jpg" download="TMS-Nexora-Photography-Videography-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-photo-framing.jpg', 'Photo Printing &amp; Framing Gifts — TMS Nexora Media')">
+              <img src="images/post-photo-framing.jpg" alt="Photo Printing and Framing Gifts Social Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Printing &amp; Gift Frames</span>
+              <a href="images/post-photo-framing.jpg" download="TMS-Nexora-Photo-Framing-Gifts-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-neutral-900/85 border border-amber-400/20 hover:border-amber-400/60 p-3 transition-all group">
+            <div class="aspect-square overflow-hidden rounded-2xl cursor-pointer" onclick="openLightbox('images/post-price-promo.jpg', 'Affordable Creative Services Price Promo — TMS Nexora Media')">
+              <img src="images/post-price-promo.jpg" alt="Affordable Creative Services Price List Promo Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Price List Promo</span>
+              <a href="images/post-price-promo.jpg" download="TMS-Nexora-Price-Promo-Post.jpg" class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30 hover:bg-amber-400 hover:text-neutral-950 transition-colors">Download</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-gradient-to-br from-amber-400/20 via-neutral-900 to-neutral-950 border border-amber-400/40 p-6 flex flex-col justify-between text-center">
+            <div class="my-auto space-y-3 py-4">
+              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-amber-400/20 text-amber-300">From Rs. 300/-</span>
+              <h3 class="font-display font-bold text-xl text-white">Need a Custom Post for Your Business?</h3>
+              <p class="text-xs text-neutral-300">Fast turnaround, clean layouts, and affordable low-budget pricing.</p>
+            </div>
+            <a href="https://wa.me/94769308961?text=Hello%20TMS%20Nexora%20Media!%20I%20want%20to%20order%20a%20custom%20social%20media%20post." target="_blank" rel="noopener noreferrer" class="block py-3 rounded-full text-xs font-bold text-neutral-950 bg-gradient-to-r from-amber-300 to-amber-500 hover:brightness-110 transition-all">Order Now on WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-neutral-900/40 border-t border-amber-500/15">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-amber-500/10 via-neutral-900 to-neutral-950 border border-amber-400/25 p-8">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Contact Us</span>
+            <h2 class="font-display font-bold text-3xl text-white mt-2 mb-4">Let's Create Something Great</h2>
+            <p class="text-neutral-300 text-sm mb-8">
+              Ready for a poster, video edit, CV design, presentation, or full social media management? Reach out to <strong class="text-white">TMS Nexora Media</strong> directly.
+            </p>
+
+            <div class="space-y-4 border-t border-white/10 pt-6 text-sm">
+              <div>
+                <p class="text-xs text-neutral-400 uppercase tracking-wider">WhatsApp / Call</p>
+                <a href="https://wa.me/94769308961" target="_blank" rel="noopener noreferrer" class="text-amber-300 font-semibold text-base hover:underline mt-0.5 inline-block">+94 76 930 8961</a>
+              </div>
+              <div>
+                <p class="text-xs text-neutral-400 uppercase tracking-wider">Email</p>
+                <a href="mailto:nexoramedia@gmail.com" class="text-white font-medium hover:text-amber-300 mt-0.5 inline-block">nexoramedia@gmail.com</a>
+              </div>
+              <div>
+                <p class="text-xs text-neutral-400 uppercase tracking-wider mb-2.5">Follow Us</p>
+                <div class="flex flex-wrap gap-2.5">
+                  <a href="https://www.facebook.com/share/1deKWo2N3i/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/15 hover:border-amber-400/60 hover:text-amber-300 text-neutral-200 text-xs font-semibold transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                    Facebook
+                  </a>
+                  <a href="https://www.tiktok.com/@tms_nexora_media?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/15 hover:border-amber-400/60 hover:text-amber-300 text-neutral-200 text-xs font-semibold transition-all">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                    TikTok (@tms_nexora_media)
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="lg:col-span-7 rounded-3xl bg-neutral-900/85 border border-white/10 p-7 sm:p-9 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-2">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="e.g. Kasun Perera" class="w-full px-4 py-3 rounded-xl bg-neutral-950/90 border border-white/10 text-white text-sm placeholder-neutral-500 focus:outline-none focus:border-amber-400 transition-colors" />
+              </div>
+              <div>
+                <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-2">Phone / WhatsApp</label>
+                <input type="text" id="phone" name="phone" required placeholder="e.g. 077 123 4567" class="w-full px-4 py-3 rounded-xl bg-neutral-950/90 border border-white/10 text-white text-sm placeholder-neutral-500 focus:outline-none focus:border-amber-400 transition-colors" />
+              </div>
+            </div>
+
+            <div>
+              <label for="service" class="block text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-2">Service Needed</label>
+              <select id="service" name="service" class="w-full px-4 py-3 rounded-xl bg-neutral-950/90 border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400 transition-colors">
+                <option value="Graphic Design">Graphic Design (From Rs. 300/-)</option>
+                <option value="Video Editing">Video Editing (Reels / TikTok / Short Videos)</option>
+                <option value="Typesetting & CV Design">Typesetting &amp; CV Design (Typing Rs. 50/-/pg, CV Rs. 300/-+)</option>
+                <option value="Presentation Design">Presentation Design (Rs. 100/-/slide+)</option>
+                <option value="Photography & Videography">Photography &amp; Videography</option>
+                <option value="Photo Printing & Framing Gifts">Photo Printing &amp; Framing Gifts</option>
+                <option value="Social Media Channel Handling">Social Media Channel Handling (Rs. 5,000/-/mo+)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-2">Project Details</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Tell us what you need..." class="w-full px-4 py-3 rounded-xl bg-neutral-950/90 border border-white/10 text-white text-sm placeholder-neutral-500 focus:outline-none focus:border-amber-400 transition-colors resize-y"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <button type="button" id="whatsappSendBtn" class="flex-1 py-3.5 rounded-full text-sm sm:text-base font-bold text-neutral-950 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 hover:brightness-110 shadow-xl shadow-amber-500/20 transition-all">
+                Send via WhatsApp
+              </button>
+              <button type="submit" class="sm:w-48 py-3.5 rounded-full text-sm font-semibold text-white bg-white/5 border border-white/15 hover:bg-white/10 transition-all">
+                Save Preview
+              </button>
+            </div>
+
+            <div id="formStatus" role="status" class="hidden rounded-xl bg-emerald-500/15 border border-emerald-400/35 px-4 py-3 text-sm text-emerald-200"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-amber-500/15 py-10 text-sm text-neutral-400">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; <span id="year"></span> <strong class="text-white">TMS NEXORA MEDIA</strong> &bull; Create. Connect. Grow.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="#services" class="hover:text-amber-300 transition-colors">Services</a>
+        <a href="#pricing" class="hover:text-amber-300 transition-colors">Prices</a>
+        <a href="#posts" class="hover:text-amber-300 transition-colors">Posts</a>
+        <a href="#gallery" class="hover:text-amber-300 transition-colors">Gallery</a>
+        <a href="https://www.facebook.com/share/1deKWo2N3i/" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-amber-300 transition-colors">Facebook</a>
+        <a href="https://www.tiktok.com/@tms_nexora_media?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="text-neutral-300 hover:text-amber-300 transition-colors">TikTok</a>
+        <a href="https://wa.me/94769308961" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Image Lightbox Modal -->
+  <div id="lightboxModal" aria-hidden="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-neutral-950/90 backdrop-blur-md p-4">
+    <div class="relative max-w-4xl w-full flex flex-col items-center">
+      <div class="w-full flex items-center justify-between mb-3 px-1">
+        <p id="lightboxCaption" class="font-display font-semibold text-sm sm:text-base text-amber-300"></p>
+        <button id="lightboxClose" type="button" aria-label="Close image preview" class="w-9 h-9 rounded-full bg-white/10 hover:bg-amber-400 hover:text-neutral-950 text-white text-xl grid place-items-center transition-colors">&times;</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" class="max-h-[82vh] w-auto rounded-2xl border border-amber-400/30 shadow-2xl" />
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuToggle.setAttribute('aria-expanded', String(!isHidden));
+    });
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Plan CTA pre-fills Service dropdown
+    document.querySelectorAll('.plan-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const select = document.getElementById('service');
+        if (btn.dataset.plan) select.value = btn.dataset.plan;
+      });
+    });
+
+    // Price List category filtering
+    const priceButtons = document.querySelectorAll('.price-filter-btn');
+    const priceCards = document.querySelectorAll('.price-card');
+    priceButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        priceButtons.forEach((b) => {
+          b.className = 'price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 border border-white/10 text-neutral-300 hover:text-white transition-all';
+        });
+        btn.className = 'price-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-300 to-amber-500 text-neutral-950 transition-all';
+        const cat = btn.dataset.priceCat;
+        priceCards.forEach((card) => {
+          const match = cat === 'all' || card.dataset.priceCat === cat;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+
+    // Lightbox Viewer
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    window.openLightbox = (src, caption) => {
+      lightboxImg.src = src;
+      lightboxImg.alt = caption;
+      lightboxCaption.textContent = caption;
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+      lightboxModal.setAttribute('aria-hidden', 'false');
+    };
+
+    const closeLightbox = () => {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+      lightboxModal.setAttribute('aria-hidden', 'true');
+      lightboxImg.src = '';
+    };
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
+    });
+
+    // Send directly via WhatsApp
+    document.getElementById('whatsappSendBtn').addEventListener('click', () => {
+      const name = document.getElementById('name').value.trim() || 'Client';
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      const text = `Hello TMS Nexora Media!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0ADetails: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/94769308961?text=${text}`, '_blank', 'noopener,noreferrer');
+    });
+
+    // Preview Save Handler
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const service = document.getElementById('service').value;
+      formStatus.textContent = `Thank you, ${name || 'there'}! Your "${service}" request has been prepared. Click "Send via WhatsApp" to message +94 76 930 8961 directly.`;
+      formStatus.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
